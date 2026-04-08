@@ -2,6 +2,7 @@
   "sourceLanguage" : "en",
   "strings" : {
     "toast.accessibility.error" : {
+      "comment" : "Error notification",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -12,6 +13,7 @@
       }
     },
     "toast.accessibility.info" : {
+      "comment" : "Info notification",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -22,6 +24,7 @@
       }
     },
     "toast.accessibility.success" : {
+      "comment" : "Success notification",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -32,6 +35,7 @@
       }
     },
     "toast.accessibility.tapHint" : {
+      "comment" : "Tap to dismiss",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -42,6 +46,7 @@
       }
     },
     "toast.accessibility.warning" : {
+      "comment" : "Warning notification",
       "localizations" : {
         "en" : {
           "stringUnit" : {

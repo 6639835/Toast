@@ -8,10 +8,18 @@
 
 /* Begin PBXBuildFile section */
 		5F860AC12F869DDD00404611 /* Toast.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5F860AB52F869DDD00404611 /* Toast.framework */; };
+		5F860AD02F869DDD00404611 /* Toast.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5F860AB52F869DDD00404611 /* Toast.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
 		5F860AC22F869DDD00404611 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5F860AAC2F869DDD00404611 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5F860AB42F869DDD00404611;
+			remoteInfo = Toast;
+		};
+		5F860AD12F869DDD00404611 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 5F860AAC2F869DDD00404611 /* Project object */;
 			proxyType = 1;
@@ -23,6 +31,7 @@
 /* Begin PBXFileReference section */
 		5F860AB52F869DDD00404611 /* Toast.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Toast.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		5F860AC02F869DDD00404611 /* ToastTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ToastTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		5F860AD22F869DDD00404611 /* ToastDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ToastDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -34,6 +43,11 @@
 		5F860AC42F869DDD00404611 /* ToastTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = ToastTests;
+			sourceTree = "<group>";
+		};
+		5F860AD32F869DDD00404611 /* ToastDemo */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ToastDemo;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -54,6 +68,14 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		5F860AD52F869DDD00404611 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5F860AD02F869DDD00404611 /* Toast.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -62,6 +84,7 @@
 			children = (
 				5F860AB72F869DDD00404611 /* Toast */,
 				5F860AC42F869DDD00404611 /* ToastTests */,
+				5F860AD32F869DDD00404611 /* ToastDemo */,
 				5F860AB62F869DDD00404611 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -71,6 +94,7 @@
 			children = (
 				5F860AB52F869DDD00404611 /* Toast.framework */,
 				5F860AC02F869DDD00404611 /* ToastTests.xctest */,
+				5F860AD22F869DDD00404611 /* ToastDemo.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -134,6 +158,29 @@
 			productReference = 5F860AC02F869DDD00404611 /* ToastTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
+		5F860AD72F869DDD00404611 /* ToastDemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5F860ADB2F869DDD00404611 /* Build configuration list for PBXNativeTarget "ToastDemo" */;
+			buildPhases = (
+				5F860AD42F869DDD00404611 /* Sources */,
+				5F860AD52F869DDD00404611 /* Frameworks */,
+				5F860AD62F869DDD00404611 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5F860AD82F869DDD00404611 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				5F860AD32F869DDD00404611 /* ToastDemo */,
+			);
+			name = ToastDemo;
+			packageProductDependencies = (
+			);
+			productName = ToastDemo;
+			productReference = 5F860AD22F869DDD00404611 /* ToastDemo.app */;
+			productType = "com.apple.product-type.application";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -148,6 +195,9 @@
 						CreatedOnToolsVersion = 26.3;
 					};
 					5F860ABF2F869DDD00404611 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					5F860AD72F869DDD00404611 = {
 						CreatedOnToolsVersion = 26.3;
 					};
 				};
@@ -168,6 +218,7 @@
 			targets = (
 				5F860AB42F869DDD00404611 /* Toast */,
 				5F860ABF2F869DDD00404611 /* ToastTests */,
+				5F860AD72F869DDD00404611 /* ToastDemo */,
 			);
 		};
 /* End PBXProject section */
@@ -181,6 +232,13 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		5F860ABE2F869DDD00404611 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5F860AD62F869DDD00404611 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -204,6 +262,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		5F860AD42F869DDD00404611 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -211,6 +276,11 @@
 			isa = PBXTargetDependency;
 			target = 5F860AB42F869DDD00404611 /* Toast */;
 			targetProxy = 5F860AC22F869DDD00404611 /* PBXContainerItemProxy */;
+		};
+		5F860AD82F869DDD00404611 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5F860AB42F869DDD00404611 /* Toast */;
+			targetProxy = 5F860AD12F869DDD00404611 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -477,6 +547,62 @@
 			};
 			name = Release;
 		};
+		5F860AD92F869DDD00404611 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5M6X766FSQ;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Justin.ToastDemo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5F860ADA2F869DDD00404611 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5M6X766FSQ;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Justin.ToastDemo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -503,6 +629,15 @@
 			buildConfigurations = (
 				5F860ACD2F869DDD00404611 /* Debug */,
 				5F860ACE2F869DDD00404611 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5F860ADB2F869DDD00404611 /* Build configuration list for PBXNativeTarget "ToastDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5F860AD92F869DDD00404611 /* Debug */,
+				5F860ADA2F869DDD00404611 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
