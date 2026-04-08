@@ -128,7 +128,6 @@ struct ToastContainerView: View {
                     }
                 }
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
-                .allowsHitTesting(currentItem != nil)
                 .ignoresSafeArea(edges: .all)
             }
             .animation(
@@ -137,7 +136,9 @@ struct ToastContainerView: View {
                     : (reduceMotion ? ToastAnimation.reducedExit : ToastAnimation.exit),
                 value: currentItem?.id
             )
-            .allowsHitTesting(currentItem != nil)
+            // Disable hit testing on the full-screen container — touches must
+            // only be intercepted by the toast view itself (via PassThroughWindow).
+            .allowsHitTesting(false)
     }
 
     // MARK: - Positioning
@@ -149,19 +150,22 @@ struct ToastContainerView: View {
             case .top:
                 ToastView(item: item, onDismiss: onDismiss)
                     .padding(.top, safeArea.top + ToastSpacing.topClearance)
-                Spacer()
+                    .allowsHitTesting(true)
+                Spacer().allowsHitTesting(false)
             case .center:
-                Spacer()
+                Spacer().allowsHitTesting(false)
                 ToastView(item: item, onDismiss: onDismiss)
-                Spacer()
+                    .allowsHitTesting(true)
+                Spacer().allowsHitTesting(false)
             case .bottom:
-                Spacer()
+                Spacer().allowsHitTesting(false)
                 ToastView(item: item, onDismiss: onDismiss)
                     .padding(.bottom, bottomPadding)
+                    .allowsHitTesting(true)
             }
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .allowsHitTesting(true)
+        .allowsHitTesting(false)
     }
 
     /// Bottom offset, rising above the keyboard when it is visible.
