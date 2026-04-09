@@ -165,7 +165,6 @@ struct ToastContainerView: View {
             }
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .allowsHitTesting(false)
     }
 
     /// Bottom offset, rising above the keyboard when it is visible.
