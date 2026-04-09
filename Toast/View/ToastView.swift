@@ -64,27 +64,46 @@ struct ToastView: View {
     @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
     var body: some View {
-        content
-            .background(background)
-            .clipShape(RoundedRectangle(cornerRadius: ToastMetrics.cornerRadius, style: .continuous))
-            // Subtle shadow for depth without theatrics.
-            .shadow(color: .black.opacity(0.08), radius: 8, x: 0, y: 4)
-            .frame(minWidth: ToastMetrics.minimumWidth)
-            .padding(.horizontal, 20)
-            .contentShape(RoundedRectangle(cornerRadius: ToastMetrics.cornerRadius, style: .continuous))
-            .onTapGesture {
-                if item.tapToDismiss {
-                    onDismiss()
+        if #available(iOS 26, *), !reduceTransparency {
+            content
+                .glassEffect(.regular, in: RoundedRectangle(cornerRadius: ToastMetrics.cornerRadius, style: .continuous))
+                .frame(minWidth: ToastMetrics.minimumWidth)
+                .padding(.horizontal, 20)
+                .contentShape(RoundedRectangle(cornerRadius: ToastMetrics.cornerRadius, style: .continuous))
+                .onTapGesture {
+                    if item.tapToDismiss {
+                        onDismiss()
+                    }
                 }
-            }
-            // Accessibility: expose the toast as a single element with a
-            // combined label rather than letting VoiceOver traverse sub-elements.
-            .accessibilityElement(children: .ignore)
-            .accessibilityLabel(accessibilityLabel)
-            .accessibilityHint(item.tapToDismiss
-                ? NSLocalizedString("toast.accessibility.tapHint", bundle: .toast, comment: "Tap to dismiss")
-                : "")
-            .accessibilityAddTraits(.isStaticText)
+                .accessibilityElement(children: .ignore)
+                .accessibilityLabel(accessibilityLabel)
+                .accessibilityHint(item.tapToDismiss
+                    ? NSLocalizedString("toast.accessibility.tapHint", bundle: .toast, comment: "Tap to dismiss")
+                    : "")
+                .accessibilityAddTraits(.isStaticText)
+        } else {
+            content
+                .background(background)
+                .clipShape(RoundedRectangle(cornerRadius: ToastMetrics.cornerRadius, style: .continuous))
+                // Subtle shadow for depth without theatrics.
+                .shadow(color: .black.opacity(0.08), radius: 8, x: 0, y: 4)
+                .frame(minWidth: ToastMetrics.minimumWidth)
+                .padding(.horizontal, 20)
+                .contentShape(RoundedRectangle(cornerRadius: ToastMetrics.cornerRadius, style: .continuous))
+                .onTapGesture {
+                    if item.tapToDismiss {
+                        onDismiss()
+                    }
+                }
+                // Accessibility: expose the toast as a single element with a
+                // combined label rather than letting VoiceOver traverse sub-elements.
+                .accessibilityElement(children: .ignore)
+                .accessibilityLabel(accessibilityLabel)
+                .accessibilityHint(item.tapToDismiss
+                    ? NSLocalizedString("toast.accessibility.tapHint", bundle: .toast, comment: "Tap to dismiss")
+                    : "")
+                .accessibilityAddTraits(.isStaticText)
+        }
     }
 
     // MARK: - Content
