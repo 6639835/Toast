@@ -22,17 +22,11 @@ Add Toast to your `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/your-username/Toast.git", from: "1.0.0")
+    .package(url: "https://github.com/6639835/Toast.git", from: "1.0.0")
 ]
 ```
 
 Or add it via Xcode: **File → Add Package Dependencies** and enter the repository URL.
-
-### CocoaPods
-
-```ruby
-pod 'Toast', '~> 1.0'
-```
 
 ---
 
